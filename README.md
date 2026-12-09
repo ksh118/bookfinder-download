@@ -2,9 +2,9 @@
 
 학교 도서관 책 찾기 키오스크 앱(안드로이드 태블릿)을 받는 곳이에요.
 
-## 최신 버전: 0.8
+## 최신 버전: 0.9
 
-**[내려받기 (44 MB)](https://raw.githubusercontent.com/ksh118/bookfinder-download/main/apk/sannae-bookfinder-0.8.apk)**
+**[내려받기 (44 MB)](https://raw.githubusercontent.com/ksh118/bookfinder-download/main/apk/sannae-bookfinder-0.9.apk)**
 
 오른쪽 **Releases**에도 버전마다 올라가요 (항상 최신: [releases/latest](https://github.com/ksh118/bookfinder-download/releases/latest)).
 
@@ -16,7 +16,15 @@
 
 ## 버전 기록
 
-### 0.8  (최신)
+### 0.9  (최신)
+
+2026-12-09 · [sannae-bookfinder-0.9.apk 내려받기](https://raw.githubusercontent.com/ksh118/bookfinder-download/main/apk/sannae-bookfinder-0.9.apk) · 44 MB
+
+- 와이파이가 끊기면 왼쪽 위에 빨간 표시가 떠요
+- '관리 서버와 연결할 수 없어요' 창에서 바로 와이파이 연결하기
+- 설정 → 도서 목록·관리에 와이파이 상태와 연결하기 버튼
+
+### 0.8
 
 2026-12-09 · [sannae-bookfinder-0.8.apk 내려받기](https://raw.githubusercontent.com/ksh118/bookfinder-download/main/apk/sannae-bookfinder-0.8.apk) · 44 MB
 
