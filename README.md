@@ -6,6 +6,8 @@
 
 **[내려받기 (44 MB)](https://raw.githubusercontent.com/ksh118/bookfinder-download/main/apk/sannae-bookfinder-0.5.apk)**
 
+오른쪽 **Releases**에도 버전마다 올라가요 (항상 최신: [releases/latest](https://github.com/ksh118/bookfinder-download/releases/latest)).
+
 ## 설치
 
 1. 태블릿에서 위 링크를 눌러 APK를 받아요.

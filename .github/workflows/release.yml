@@ -1,0 +1,33 @@
+# versions.json 에 새 버전이 들어오면 GitHub 릴리스(오른쪽 Releases)를 자동으로 만들어요.
+# 버전마다 태그 v<이름>, 바뀐 점, APK 두 개(버전 이름 붙은 것 + 항상 같은 이름 sannae-bookfinder.apk).
+name: 릴리스 만들기
+on:
+  push:
+    branches: [main]
+    paths: [versions.json, .github/workflows/release.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 아직 없는 버전 릴리스
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          newest=$(jq -r 'max_by(.code).name' versions.json)
+          jq -c 'sort_by(.code)[]' versions.json | while read -r v; do
+            name=$(echo "$v" | jq -r .name)
+            apk=$(echo "$v" | jq -r .apk)
+            tag="v$name"
+            if gh release view "$tag" >/dev/null 2>&1; then echo "$tag 이미 있음"; continue; fi
+            echo "$v" | jq -r '.notes[] | "- " + .' > notes.md
+            mkdir -p out && cp "$apk" out/sannae-bookfinder.apk
+            latest=false; [ "$name" = "$newest" ] && latest=true
+            gh release create "$tag" "$apk" out/sannae-bookfinder.apk \
+              --title "$name" --notes-file notes.md --target "$GITHUB_SHA" --latest=$latest
+            echo "$tag 만듦"
+          done
