@@ -2,9 +2,9 @@
 
 학교 도서관 책 찾기 키오스크 앱(안드로이드 태블릿)을 받는 곳이에요.
 
-## 최신 버전: 1.0
+## 최신 버전: 1.1
 
-**[내려받기 (44 MB)](https://raw.githubusercontent.com/ksh118/bookfinder-download/main/apk/sannae-bookfinder-1.0.apk)**
+**[내려받기 (44 MB)](https://raw.githubusercontent.com/ksh118/bookfinder-download/main/apk/sannae-bookfinder-1.1.apk)**
 
 오른쪽 **Releases**에도 버전마다 올라가요 (항상 최신: [releases/latest](https://github.com/ksh118/bookfinder-download/releases/latest)).
 
@@ -16,7 +16,17 @@
 
 ## 버전 기록
 
-### 1.0  (최신)
+### 1.1  (최신)
+
+2026-12-17 · [sannae-bookfinder-1.1.apk 내려받기](https://raw.githubusercontent.com/ksh118/bookfinder-download/main/apk/sannae-bookfinder-1.1.apk) · 44 MB
+
+- 찾기 · 최근에 찾은 책 · 많이 찾은 책이 화면 전체로 나와요
+- 카메라도 화면 전체로 (왼쪽 카메라, 오른쪽 찍는 방법)
+- 바코드를 읽으면 찍은 화면이 오른쪽 '이 책이 맞나요?' 상자로 줄어들어요
+- 지도는 '도서관 지도'를 누를 때와 책을 찾을 때만 나와요
+- 메뉴 화면 옆에 지도가 조금 남아 보이던 것 고침
+
+### 1.0
 
 2026-12-14 · [sannae-bookfinder-1.0.apk 내려받기](https://raw.githubusercontent.com/ksh118/bookfinder-download/main/apk/sannae-bookfinder-1.0.apk) · 44 MB
 
